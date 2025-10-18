@@ -1,17 +1,17 @@
-# 🤖 AI Explainer Extension
+#  AI Explainer Extension
 
 A Chrome browser extension that provides instant AI-powered explanations for any selected text using Google's Gemini AI.
 
 ## ✨ Features
 
-- 🎯 **One-Click Explanation**: Right-click any selected text to get AI explanation
-- 🧠 **Powered by Gemini AI**: Uses Google's latest Gemini models for accurate explanations
-- 📊 **Usage Tracking**: Built-in daily usage counter with visual indicators
-- 💰 **Freemium Model**: 8 free explanations per day, with donation option for unlimited access
-- 🎨 **Clean UI**: Simple, responsive popup interface
-- 🛡️ **Error Handling**: Robust error handling with user-friendly messages
+-  **One-Click Explanation**: Right-click any selected text to get AI explanation
+-  **Powered by Gemini AI**: Uses Google's latest Gemini models for accurate explanations
+-  **Usage Tracking**: Built-in daily usage counter with visual indicators
+-  **Freemium Model**: 8 free explanations per day, with donation option for unlimited access
+-  **Clean UI**: Simple, responsive popup interface
+-  **Error Handling**: Robust error handling with user-friendly messages
 
-## 🚀 Installation
+##  Installation
 
 ### Load as Unpacked Extension
 
@@ -69,3 +69,4 @@ If you find this extension helpful, consider supporting the development:
 ---
 
 *Made with ❤️ for better web browsing experience*
+
