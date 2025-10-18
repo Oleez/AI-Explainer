@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Explanation</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 20px;
+      margin: 0;
+    }
+    #usage-counter {
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      padding: 5px 10px;
+      border-radius: 5px;
+      display: inline-block;
+    }
+    .usage-green { background-color: #d4edda; color: #155724; }
+    .usage-yellow { background-color: #fff3cd; color: #856404; }
+    .usage-red { background-color: #f8d7da; color: #721c24; }
+    #result {
+      margin-top: 20px;
+      line-height: 1.4;
+    }
+    .demo-notice {
+      background-color: #e3f2fd;
+      border: 1px solid #2196f3;
+      border-radius: 5px;
+      padding: 10px;
+      margin-bottom: 15px;
+      color: #1976d2;
+    }
+  </style>
+</head>
+<body>
+  <h2>AI Explanation</h2>
+  <div class="demo-notice">
+    <strong>Demo Version:</strong> This is a demonstration version. To use with real AI, you'll need to add your own API key.
+  </div>
+  <div id="usage-counter"></div>
+  <div id="result">Loading...</div>
+  <script src="popup.js"></script>
+</body>
+</html>
